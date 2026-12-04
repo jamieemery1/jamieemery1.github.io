@@ -1,0 +1,103 @@
+% CV for Jamie Emery. Layout modelled on Evan Soltas's CV:
+% Times, bold section headings, year column on the left, quoted paper titles with hanging indent.
+% Compile:  cd cv && latexmk -pdf emery_cv.tex      (output copied to ../files/Emery_CV.pdf)
+% Anything in red (\tbd{...}) still needs to be filled in or confirmed.
+\documentclass[12pt]{article}
+\usepackage[letterpaper, margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}                  % Times
+\usepackage{xcolor}
+\usepackage{array, tabularx}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{plain}                       % centred page numbers
+\setlength{\parindent}{0pt}
+\linespread{1.04}
+
+\newcommand{\tbd}[1]{\textcolor{red}{#1}}
+
+% Section heading: bold, space above and below (Soltas style, no rule)
+% (the vskip/penalty trick moves a heading to the next page rather than strand it at the bottom)
+\newcommand{\cvsection}[1]{\par\vskip 0pt plus 1.5in\penalty-200\vskip 0pt plus -1.5in\vspace{14pt}{\bfseries #1}\par\nopagebreak\vspace{8pt}}
+
+% Dated entries: year column + text column
+\newenvironment{entries}{\tabularx{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.35in}>{\raggedright\arraybackslash}X@{}}}{\endtabularx}
+
+% Papers: quoted title, hanging indent
+\newcommand{\paper}[1]{\par\hangindent=0.35in\hangafter=1 #1\par\vspace{9pt}}
+
+\begin{document}
+
+\begin{center}{\large\bfseries JAMIE EMERY}\end{center}
+\vspace{4pt}
+
+\begin{tabularx}{\textwidth}{@{}X l l@{}}
+MIT Department of Economics & Email   & \href{mailto:jemery@mit.edu}{jemery@mit.edu} \\
+50 Memorial Drive           & Website & \href{https://jamieemery1.github.io}{jamieemery1.github.io} \\
+Cambridge, MA 02142         &         & \\
+\end{tabularx}
+
+\cvsection{Education}
+\begin{entries}
+2023--      & Massachusetts Institute of Technology (MIT), Ph.D., Economics \\
+2020--2021  & University of British Columbia, M.A., Economics \\
+2016--2020  & University of Victoria, B.Sc., Economics (Honours) \\
+\end{entries}
+
+\cvsection{Fields}
+Public Economics, Labor Economics
+
+\cvsection{Research in Progress}
+\paper{``General Equilibrium Effects of Welfare Reform.''}
+\paper{``The Impact of Marginal Divorces'' (with Caroline Chin and Clare Suter).}
+\paper{``The Evolution of Child Penalties and Exposure to Working Mothers.''}
+
+\cvsection{Fellowships, Grants, and Awards}
+\begin{entries}
+2026--2028  & Graduate Research Fellowship, American Institute for Boys and Men \\
+2026        & Jerry A. Hausman Graduate Dissertation Fellowship, MIT \\
+2025--2026  & George and Obie Shultz Fund Grant (2x), MIT \\
+2023--2027  & Doctoral Fellowship, Social Sciences and Humanities Research Council of Canada (SSHRC) \\
+2023        & Ida M. Green Fellowship, MIT \\
+2023        & Department of Economics Fellowship, MIT \\
+2021        & Master's Thesis Prize, University of British Columbia \\
+2020        & Canada Graduate Scholarship -- Master's, SSHRC \\
+2020        & Master's Scholarship for Women in Economics and Finance, Bank of Canada \\
+2020        & Kenneth L.\ Avio Honours Prize for Most Outstanding Honours Thesis, University of Victoria \\
+2019        & Jamie Cassels Undergraduate Research Award, University of Victoria \\
+\end{entries}
+
+\cvsection{Research Experience}
+\begin{entries}
+2024        & Research Assistant for Prof.\ Nina Roussille, MIT \\
+2024        & Research Assistant for Prof.\ Nathan Hendren, MIT \\
+2021--2023  & Pre-Doctoral Fellow for Prof.\ Nathan Hendren, Harvard University \\
+2021        & Research Assistant for Prof.\ Matt Lowe, University of British Columbia \\
+2020        & Research Assistant, Bank of Canada \\
+2019        & Policy Analyst, British Columbia Ministry of Health \\
+\end{entries}
+
+\cvsection{Teaching and Department Service}
+\begin{entries}
+2024        & MIT 14.472: Public Economics II (PhD) \newline
+              \hspace*{1em}Teaching Assistant to Professors Amy Finkelstein and Nathan Hendren \\ \noalign{\vspace{4pt}}
+2021        & UBC: Seminar in Applied Economics (Undergraduate) \newline
+              \hspace*{1em}Teaching Assistant to Professor Marina Adshade \\ \noalign{\vspace{4pt}}
+2020        & UBC: Principles of Microeconomics (Undergraduate) \newline
+              \hspace*{1em}Teaching Assistant to Professor Patrick Francois \\ \noalign{\vspace{4pt}}
+2018--2020  & University of Victoria: Principles of Microeconomics (Undergraduate) \newline
+              \hspace*{1em}Teaching Assistant to Professor Emma Hutchinson \\ \noalign{\vspace{12pt}}
+2025--2026  & Organizer, MIT Labor Lunch \\
+2024--2025  & Co-organizer, Economics Mentoring Program \\
+2024--      & Organizer, MIT Gender Reading Group \\
+2023--      & Mentor, Economics Mentoring Program \\
+\end{entries}
+
+\cvsection{Professional Service}
+\begin{entries}
+Referee     & \textit{Review of Economics and Statistics} \\
+\end{entries}
+
+\vfill
+{\small Last updated: \today}
+
+\end{document}
