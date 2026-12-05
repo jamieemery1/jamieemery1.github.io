@@ -126,7 +126,7 @@
         if (paused || document.body.classList.contains('editing')) return;
         const vis = imgs().filter(im => im.offsetParent);          // skip panels hidden on phones
         show(vis[(vis.indexOf(current) + 1) % vis.length]);
-      }, 3500);
+      }, 2750);
     })();
   </script>
 

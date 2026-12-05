@@ -48,7 +48,7 @@ h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; co
   transform: scale(var(--z, 1));
   transform-origin: var(--x, 50%) var(--y, 50%);
   filter: grayscale(1) contrast(1.05) brightness(1.02);
-  transition: filter 1.4s ease;
+  transition: filter 1.3s ease;
 }
 .panel img.on { filter: saturate(1.1) contrast(1.04); }
 
