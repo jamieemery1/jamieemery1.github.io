@@ -132,8 +132,15 @@ footer p { margin: 0; padding-top: 18px; border-top: 1px solid var(--line); font
 /* ============ MOBILE ============ */
 @media (max-width: 680px) {
   .wrap { padding: 0 16px; }
-  .strip { height: 130px; margin-top: 16px; }
-  .strip .panel:nth-child(n+3) { display: none; }
+  /* phones: all six photos as a 3 x 2 grid instead of one long row */
+  .strip {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr;
+    gap: 4px;
+    height: 220px;
+    margin-top: 16px;
+  }
   .intro { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; justify-items: center; text-align: center; }
   .photo { width: 150px; height: 150px; }
   .photo.rect { width: 160px; height: 200px; }
